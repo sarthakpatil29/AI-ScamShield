@@ -44,6 +44,12 @@ ScamShield is a **cybersecurity + AI-powered phishing detection system** that sc
 
 ---
 
+## 📸 Screenshots
+<img width="1907" height="887" alt="Screenshot 2026-04-26 161324" src="https://github.com/user-attachments/assets/79bfd6fa-49d9-4533-9de8-01b75acd2e5f" />
+<img width="1896" height="969" alt="Screenshot 2026-04-26 161301" src="https://github.com/user-attachments/assets/090978f4-64b4-402a-9c47-047392b62e0b" />
+
+---
+
 
 ## 📌 Future Improvements
 
@@ -56,4 +62,4 @@ ScamShield is a **cybersecurity + AI-powered phishing detection system** that sc
 
 ## 👨‍💻 Author
 
-Built by **[Sarthak Patil]**
+Built by **Sarthak Patil**
