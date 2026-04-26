@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ScamShield AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🛡️ ScamShield AI</h1>
+<p>Next-Gen Website Threat Intelligence System</p>
+
+<form method="POST">
+    <input type="text" name="url" placeholder="Enter website URL" required>
+    <button>Scan</button>
+</form>
+
+{% if result %}
+
+<div class="card">
+
+    <h2>{{ result.label }}</h2>
+    <h3>Risk Score: {{ result.score }}/100</h3>
+
+    <div class="bar">
+        <div class="fill" style="width: {{ result.score }}%;"></div>
+    </div>
+
+    <h3>Findings:</h3>
+    <ul>
+        {% for r in result.reasons %}
+            <li>{{ r }}</li>
+        {% endfor %}
+
+        {% if history %}
+<div class="card">
+    <h3>📜 Scan History</h3>
+    <ul>
+        {% for item in history %}
+            <li>
+                <b>{{ item.url }}</b> → {{ item.label }} ({{ item.score }})
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
+
+    </ul>
+
+</div>
+
+{% endif %}
+
+</body>
+</html>
